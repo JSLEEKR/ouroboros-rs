@@ -1,0 +1,24 @@
+[package]
+name = "ouroboros-rs"
+version = "1.0.0"
+edition = "2021"
+authors = ["JSLEEKR <93jslee@gmail.com>"]
+description = "Spec-driven evolutionary workflow engine — Socratic interview, seed crystallization, Double Diamond execution, 3-stage evaluation, and evolutionary loop. Reimplemented from ouroboros (Python) in Rust."
+license = "MIT"
+repository = "https://github.com/JSLEEKR/ouroboros-rs"
+keywords = ["specification", "workflow", "evolutionary", "interview", "evaluation"]
+categories = ["development-tools", "command-line-utilities"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.31", features = ["bundled"] }
+clap = { version = "4", features = ["derive"] }
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+async-trait = "0.1"
+tokio = { version = "1", features = ["full"] }
+thiserror = "1"
+
+[dev-dependencies]
+tempfile = "3"
